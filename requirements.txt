@@ -1,0 +1,4 @@
+faster-whisper>=1.0
+# GPU only (optional): CUDA runtime libs via pip
+# nvidia-cublas-cu12
+# nvidia-cudnn-cu12
